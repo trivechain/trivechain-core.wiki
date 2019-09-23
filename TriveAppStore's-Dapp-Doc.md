@@ -29,6 +29,7 @@ The flow is as below:
 ```html
 https://trvc.app/send?trivechain:TD748Hb6RX3dWuziSLL7xQ6LzSxpP4HJFY&dapp=sicblock&amount=100000000
 ```
+Parameters:
 
 | Name        | Description           | Example  |
 | ----------- | --------------------- | -------- |
