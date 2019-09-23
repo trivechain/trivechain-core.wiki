@@ -27,7 +27,7 @@ The flow is as below:
 1. User clicks on payment/transfer TRVC in your application UI.
 2. Open a new browser tab with a URL query string consists of:
 ```html
-https://trvc.app/send?trivechain:TD748Hb6RX3dWuziSLL7xQ6LzSxpP4HJFY&dapp=sicblock&amount=100000000
+https://trvc.app/send?trivechain:TD748Hb6RX3dWuziSLL7xQ6LzSxpP4HJFY&dapp=yourdapp&amount=100000000
 ```
 Parameters:
 
