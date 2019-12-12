@@ -12,7 +12,7 @@ Parameters:
 | Name        | Description           | Example  |
 | ----------- | --------------------- | -------- |
 | address | User's TRVC address on [trvc.app](https://trvc.app) | TD748Hb6RX3dWuziSLL7xQ6LzSxpP4HJFY |
-| lang | Language that uses by user on [trvc.app](https://trvc.app) | 'en' or 'zh' |
+| lang | Language that uses by user on [trvc.app](https://trvc.app) | en or zh |
 | dapp | The short name of your application | - |
 
 ## Trivechain's Insight API
